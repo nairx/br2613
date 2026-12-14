@@ -47,14 +47,21 @@
 # print("Better Luck Next Time!")
 
 
+# number = 5
+# i = 1
+# while i <= 3:
+#     num = int(input("Guess the number: "))
+#     i = i + 1
+#     if num == number:
+#         print("Well Done!")
+#         break
+# else:
+#     print("Better Luck Next Time!")
+ 
+
 number = 5
-i = 1
-while i <= 3:
+while True:
     num = int(input("Guess the number: "))
-    i = i + 1
     if num == number:
         print("Well Done!")
         break
-else:
-    print("Better Luck Next Time!")
- 
