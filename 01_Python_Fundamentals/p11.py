@@ -1,0 +1,11 @@
+name = "John Smith"
+# print(name)
+# print(name[0])
+# print(name[-1])
+# print(name[0:4])
+# print(len(name))
+# print(name.lower())
+# print(name.upper())
+# print(name.swapcase())
+# print(name.find("Smith"))
+print(name.replace("Smith","Covington"))
