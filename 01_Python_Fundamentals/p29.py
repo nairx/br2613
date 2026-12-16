@@ -1,10 +1,13 @@
-class Employee:
+from abc import ABC,abstractmethod
+
+class Employee(ABC):
     def __init__(self,name):
         self.name = name 
     def displayName(self):
         print(self.name)
+    @abstractmethod
     def displaySalary(self):
-        print(1000)
+        pass
 
 class FullTimeEmployee(Employee):
     def __init__(self,name,salary):
@@ -19,3 +22,10 @@ class PartTimeEmployee(Employee):
         self.salary = salary
     def displaySalary(self):
         print(self.salary+5000)
+
+
+fullTimeEmployee = FullTimeEmployee("John",1000)
+fullTimeEmployee.displaySalary()
+
+partTimeEmployee = PartTimeEmployee("Mike",2000)
+partTimeEmployee.displaySalary()
