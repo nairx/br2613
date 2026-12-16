@@ -33,8 +33,34 @@
 
 
 class BankAccount:
-    pass
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+ 
+    def viewBalance(self):
+        print(f"Account Holder: {self.name}")
+        print(f"Account Balance: {self. balance}")
+
+    def deposit(self, amount):
+        if amount <= 0:
+            print("Deposit amount must be greater than zero.")
+        else:
+            self.balance += amount
+            print("Deposit successful.")
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            print("Withdrawal amount must be greater than zero.")
+        elif amount > self.balance:
+            print("Insufficient balance.")
+        else:
+            self.balance -= amount
+            print("Withdrawal successful.")
 
 
 account = BankAccount("John",5000)
+account.viewBalance()
+account.deposit(1000)
+account.viewBalance()
+account.withdraw(500)
 account.viewBalance()
