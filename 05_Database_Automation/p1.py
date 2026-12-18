@@ -10,3 +10,4 @@ age integer
 '''
 cursor.execute(sql)
 conn.commit()
+conn.close()

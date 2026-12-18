@@ -7,3 +7,4 @@ values(?,?)
 '''
 cursor.execute(sql,("John",21))
 conn.commit()
+conn.close()
