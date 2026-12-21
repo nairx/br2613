@@ -5,5 +5,4 @@ cursor.execute("select * from students")
 rows = cursor.fetchall()
 for row in rows:
     print(row)
-conn.commit()
 conn.close()
