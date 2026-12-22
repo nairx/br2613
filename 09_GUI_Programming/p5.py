@@ -1,0 +1,13 @@
+from tkinter import *
+root = Tk()
+root.geometry("800x400")
+menu_bar = Menu(root)
+file_menu = Menu(menu_bar,tearoff=0)
+recent_menu = Menu(file_menu,tearoff=0)
+recent_menu.add_command(label="file1.txt")
+recent_menu.add_command(label="file2.txt")
+recent_menu.add_command(label="file3.txt")
+file_menu.add_cascade(label="Recent",menu=recent_menu)
+menu_bar.add_cascade(label="File",menu=file_menu)
+root.config(menu=menu_bar)
+root.mainloop()
