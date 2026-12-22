@@ -12,6 +12,10 @@ client, address = server.accept()
 
 print("Client connected",address)
 
+message = client.recv(1024).decode()
+
+print(message)
+
 client.close()
 
 server.close()
