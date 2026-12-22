@@ -16,6 +16,8 @@ message = client.recv(1024).decode()
 
 print(message)
 
+client.sendall("Server: Hi!".encode())
+
 client.close()
 
 server.close()
