@@ -3,7 +3,7 @@ import requests
 url = "http://127.0.0.1:8000/api/products"
 
 product = {
-    "name":"Product 1",
+    "name":"Product 2",
     "price":100
 }
 
