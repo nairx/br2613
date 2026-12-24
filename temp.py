@@ -1,10 +1,9 @@
+from google import genai
+import os
+api_key = os.getenv("gemini_api_key")
+client=genai.Client(api_key=api_key)
+chat=client.chats.create(model="gemini-2.5-flash")
+response = chat.send_message("provide 5 python mcq in json format")
+print(response.text)
 
-import pandas as pd
-from sklearn.tree import DecisionTreeClassifier
-data = {
-  "salary": [60000, 25000, 80000, 30000, 90000],
-  "credit_score": [780, 550, 820, 580, 850],
-  "existing_loans": [0, 3, 1, 4, 0],
-  "approved": [1, 0, 1, 0, 1]
-}
-df = pd.DataFrame(data)
+
